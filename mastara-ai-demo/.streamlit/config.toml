@@ -1,0 +1,22 @@
+[theme]
+base = "light"
+primaryColor = "#006B54"
+backgroundColor = "#F8FAF9"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#243B53"
+borderColor = "#C5D2CE"
+font = "sans serif"
+
+[browser]
+# Aucune statistique envoyée en local. Streamlit Community Cloud impose sa propre valeur.
+gatherUsageStats = false
+
+[client]
+# Le détail technique reste dans le terminal, jamais à l'écran.
+showErrorDetails = "none"
+toolbarMode = "minimal"
+
+[server]
+maxUploadSize = 15
+address = "127.0.0.1"
+port = 8560

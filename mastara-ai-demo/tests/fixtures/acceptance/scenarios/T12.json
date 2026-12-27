@@ -1,0 +1,13 @@
+{
+  "id": "T12",
+  "procedure_id": "PROC_001",
+  "answers": {
+    "profil": "marocain_maroc_ou_etranger",
+    "cession": "non"
+  },
+  "reference_date": "2026-12-19",
+  "applicant": "TEST ALPHA",
+  "files": [
+    "documents/T12/carte_identite.pdf"
+  ]
+}

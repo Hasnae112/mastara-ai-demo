@@ -1,0 +1,63 @@
+
+[
+  {
+    "id": "P1",
+    "name": "Obtenir le certificat de residence",
+    "description": "Demande de certificat de residence",
+    "organism": "Commune",
+    "prerequisites": [],
+    "required_documents": [
+      {
+        "id": "carte_identite",
+        "name": "Copie de la carte nationale d'identite",
+        "mandatory": true,
+        "validity_days": null,
+        "issued_by_procedure_id": null,
+        "issuing_authority": null,
+        "source": {
+          "filename": "guide.pdf",
+          "pages": [2],
+          "excerpt": "Une copie de la carte nationale est demandee."
+        }
+      }
+    ],
+    "conditions": [
+      {
+        "field": "age",
+        "operator": ">=",
+        "value": 18,
+        "text": "Le demandeur doit avoir au moins 18 ans.",
+        "source": {
+          "filename": "guide.pdf",
+          "pages": [2],
+          "excerpt": "Le demandeur doit etre majeur."
+        }
+      }
+    ],
+    "processing_days": 5,
+    "deadline_days": 10,
+    "status": "validated",
+    "source": {
+      "filename": "guide.pdf",
+      "pages": [2],
+      "excerpt": "Exemple de source documentaire."
+    }
+  },
+  {
+    "id": "P2",
+    "name": "Deposer le dossier administratif",
+    "description": "Depot du dossier complet",
+    "organism": "Administration",
+    "prerequisites": ["P1"],
+    "required_documents": [],
+    "conditions": [],
+    "processing_days": 3,
+    "deadline_days": 7,
+    "status": "draft",
+    "source": {
+      "filename": "guide.pdf",
+      "pages": [4],
+      "excerpt": "Exemple de depot administratif."
+    }
+  }
+]

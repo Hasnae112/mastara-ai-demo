@@ -1,0 +1,262 @@
+[
+  {
+    "id": "P1",
+    "name": "Certificat de residence",
+    "description": "Certificat de residence (donnees de demonstration)",
+    "organism": "Administration (demo)",
+    "prerequisites": [],
+    "required_documents": [
+      {
+        "id": "carte_identite",
+        "name": "Copie de la CNI",
+        "mandatory": true,
+        "validity_days": null,
+        "issued_by_procedure_id": null,
+        "issuing_authority": null,
+        "source": {
+          "filename": "guide_demo.pdf",
+          "pages": [
+            2
+          ]
+        }
+      }
+    ],
+    "conditions": [
+      {
+        "field": "age",
+        "operator": ">=",
+        "value": 18,
+        "text": "Le demandeur doit etre majeur.",
+        "source": {
+          "filename": "guide_demo.pdf",
+          "pages": [
+            2
+          ]
+        }
+      }
+    ],
+    "processing_days": 5,
+    "deadline_days": 10,
+    "status": "validated",
+    "source": {
+      "filename": "guide_demo.pdf",
+      "pages": [
+        1,
+        2
+      ],
+      "excerpt": "Exemple de source de demonstration."
+    }
+  },
+  {
+    "id": "P2",
+    "name": "Attestation de non-imposition locale",
+    "description": "Attestation de non-imposition locale (donnees de demonstration)",
+    "organism": "Administration (demo)",
+    "prerequisites": [
+      "P1"
+    ],
+    "required_documents": [
+      {
+        "id": "carte_identite",
+        "name": "Copie de la CNI",
+        "mandatory": true,
+        "validity_days": null,
+        "issued_by_procedure_id": null,
+        "issuing_authority": null,
+        "source": {
+          "filename": "guide_demo.pdf",
+          "pages": [
+            2
+          ]
+        }
+      },
+      {
+        "id": "justificatif_domicile",
+        "name": "Certificat de residence",
+        "mandatory": true,
+        "validity_days": 90,
+        "issued_by_procedure_id": null,
+        "issuing_authority": null,
+        "source": {
+          "filename": "guide_demo.pdf",
+          "pages": [
+            3
+          ]
+        }
+      }
+    ],
+    "conditions": [],
+    "processing_days": 7,
+    "deadline_days": 15,
+    "status": "validated",
+    "source": {
+      "filename": "guide_demo.pdf",
+      "pages": [
+        3
+      ],
+      "excerpt": "Exemple de source de demonstration."
+    }
+  },
+  {
+    "id": "P3",
+    "name": "Autorisation de construire",
+    "description": "Autorisation de construire (donnees de demonstration)",
+    "organism": "Administration (demo)",
+    "prerequisites": [
+      "P2"
+    ],
+    "required_documents": [
+      {
+        "id": "carte_identite",
+        "name": "Copie de la CNI",
+        "mandatory": true,
+        "validity_days": null,
+        "issued_by_procedure_id": null,
+        "issuing_authority": null,
+        "source": {
+          "filename": "guide_demo.pdf",
+          "pages": [
+            2
+          ]
+        }
+      },
+      {
+        "id": "contrat_vente",
+        "name": "Contrat de vente",
+        "mandatory": true,
+        "validity_days": 365,
+        "issued_by_procedure_id": null,
+        "issuing_authority": null,
+        "source": {
+          "filename": "guide_demo.pdf",
+          "pages": [
+            4
+          ]
+        }
+      }
+    ],
+    "conditions": [
+      {
+        "field": "age",
+        "operator": "lt",
+        "value": "16",
+        "text": "Age inferieur a 16 ans (condition erronee, demonstration).",
+        "source": {
+          "filename": "guide_demo.pdf",
+          "pages": [
+            4
+          ]
+        }
+      }
+    ],
+    "processing_days": 40,
+    "deadline_days": 30,
+    "status": "validated",
+    "source": {
+      "filename": "guide_demo.pdf",
+      "pages": [
+        4,
+        5
+      ],
+      "excerpt": "Exemple de source de demonstration."
+    }
+  },
+  {
+    "id": "P4",
+    "name": "Carte jeune",
+    "description": "Carte jeune (donnees de demonstration)",
+    "organism": "Administration (demo)",
+    "prerequisites": [],
+    "required_documents": [
+      {
+        "id": "carte_identite",
+        "name": "Copie de la CNI",
+        "mandatory": true,
+        "validity_days": null,
+        "issued_by_procedure_id": null,
+        "issuing_authority": null,
+        "source": {
+          "filename": "guide_demo.pdf",
+          "pages": [
+            2
+          ]
+        }
+      }
+    ],
+    "conditions": [
+      {
+        "field": "age",
+        "operator": "<",
+        "value": 18,
+        "text": "Reserve aux moins de 18 ans.",
+        "source": {
+          "filename": "guide_demo.pdf",
+          "pages": [
+            1
+          ]
+        }
+      }
+    ],
+    "processing_days": 3,
+    "deadline_days": null,
+    "status": "validated",
+    "source": {
+      "filename": "guide_demo.pdf",
+      "pages": [
+        1
+      ],
+      "excerpt": "Exemple de source de demonstration."
+    }
+  },
+  {
+    "id": "P5",
+    "name": "Depot du dossier complet",
+    "description": "Depot du dossier complet (donnees de demonstration)",
+    "organism": "Administration (demo)",
+    "prerequisites": [
+      "P3"
+    ],
+    "required_documents": [
+      {
+        "id": "justificatif_domicile",
+        "name": "Certificat de residence",
+        "mandatory": true,
+        "validity_days": 90,
+        "issued_by_procedure_id": null,
+        "issuing_authority": null,
+        "source": {
+          "filename": "guide_demo.pdf",
+          "pages": [
+            6
+          ]
+        }
+      },
+      {
+        "id": "justificatif_domicile",
+        "name": "Certificat de residence",
+        "mandatory": true,
+        "validity_days": 180,
+        "issued_by_procedure_id": null,
+        "issuing_authority": null,
+        "source": {
+          "filename": "guide_demo.pdf",
+          "pages": [
+            7
+          ]
+        }
+      }
+    ],
+    "conditions": [],
+    "processing_days": 2,
+    "deadline_days": 5,
+    "status": "draft",
+    "source": {
+      "filename": "guide_demo.pdf",
+      "pages": [
+        6,
+        7
+      ],
+      "excerpt": "Exemple de source de demonstration."
+    }
+  }
+]

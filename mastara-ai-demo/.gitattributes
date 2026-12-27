@@ -1,0 +1,13 @@
+* text=auto eol=lf
+*.ps1 text eol=crlf
+*.bat text eol=crlf
+*.traineddata binary
+*.ttf binary
+*.pdf binary
+*.png binary
+*.jpg binary
+*.bin binary
+data/catalog_complet/*.json text eol=crlf
+data/idarati_processed/**/*.json -text
+data/m3_catalog/*.json -text
+*.xlsx binary

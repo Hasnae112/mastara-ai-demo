@@ -1,0 +1,14 @@
+{
+  "id": "T08",
+  "procedure_id": "PROC_001",
+  "answers": {
+    "profil": "etranger_residant_maroc",
+    "adresse_differente": "sans_cni",
+    "cession": "non"
+  },
+  "reference_date": "2026-12-19",
+  "applicant": "TEST ALPHA",
+  "files": [
+    "documents/T08/carte_sejour.pdf"
+  ]
+}

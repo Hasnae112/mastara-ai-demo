@@ -1,0 +1,152 @@
+{
+  "_comment": "DONNÉES DE DÉMONSTRATION. Exemples conçus pour essayer l'application : les pièces, durées et conditions ne sont pas des exigences officielles.",
+  "procedures": [
+    {
+      "procedure_id": "DEMO_TH_TSC",
+      "name": "Attestation de non-imposition locale (exemple adapté)",
+      "description": "Exemple pédagogique : déclarer ne posséder aucun bien soumis à une taxe locale.",
+      "administration": "Administration fiscale (exemple)",
+      "source": "demo",
+      "source_url": null,
+      "source_detail": "Exemple adapté pour la démonstration, sans valeur officielle.",
+      "status": "draft",
+      "questions": [
+        {
+          "id": "nationalite",
+          "label": "Quelle est votre nationalité ?",
+          "options": ["marocaine", "etrangere"]
+        },
+        {
+          "id": "residence_maroc",
+          "label": "Résidez-vous au Maroc ?",
+          "options": ["oui", "non"],
+          "show_if": {"field": "nationalite", "operator": "eq", "value": "etrangere"}
+        },
+        {
+          "id": "adresse_differente",
+          "label": "Votre adresse actuelle est-elle différente de celle de votre CIN ?",
+          "options": ["oui", "non"],
+          "show_if": {"field": "nationalite", "operator": "eq", "value": "marocaine"}
+        },
+        {
+          "id": "bien_vendu",
+          "label": "Avez-vous vendu cette année le bien concerné par la taxe ?",
+          "options": ["oui", "non"]
+        }
+      ],
+      "documents": [
+        {
+          "document_id": "carte_identite",
+          "name": "Copie de la carte nationale d'identité",
+          "mandatory": true,
+          "condition": {"field": "nationalite", "operator": "eq", "value": "marocaine"},
+          "validity_days": null,
+          "help": "Demandée aux Marocains résidant au Maroc ou à l'étranger."
+        },
+        {
+          "document_id": "carte_sejour",
+          "name": "Copie de la carte de séjour",
+          "mandatory": true,
+          "condition": {"field": "residence_maroc", "operator": "eq", "value": "oui"},
+          "validity_days": null,
+          "help": "Demandée aux étrangers résidant au Maroc."
+        },
+        {
+          "document_id": "justificatif_domicile",
+          "name": "Certificat de résidence",
+          "mandatory": true,
+          "condition": {"field": "adresse_differente", "operator": "eq", "value": "oui"},
+          "validity_days": null,
+          "help": "Demandé si votre adresse diffère de celle de la CIN."
+        },
+        {
+          "document_id": "contrat_vente",
+          "name": "Copie du contrat de vente",
+          "mandatory": true,
+          "condition": {"field": "bien_vendu", "operator": "eq", "value": "oui"},
+          "validity_days": null,
+          "date_rule": "same_year",
+          "help": "Demandé si le bien a été cédé en cours d'année."
+        }
+      ],
+      "notices": [
+        {
+          "message": "Cet exemple ne décrit pas le cas d'un étranger résidant hors du Maroc.",
+          "condition": {"field": "residence_maroc", "operator": "eq", "value": "non"},
+          "blocking": true
+        },
+        {
+          "message": "Un formulaire de demande serait à remplir en plus de ces pièces. Il n'est pas contrôlé ici."
+        }
+      ]
+    },
+    {
+      "procedure_id": "DEMO_PASSEPORT",
+      "name": "Demande de passeport (exemple fictif)",
+      "description": "Exemple repris du cahier des charges. La durée de 90 jours illustre le contrôle d'ancienneté, ce n'est pas une règle officielle.",
+      "administration": "Administration fictive",
+      "source": "demo",
+      "source_url": null,
+      "source_detail": "Cahier des charges MASTARA AI, section 6.1",
+      "status": "draft",
+      "questions": [],
+      "documents": [
+        {
+          "document_id": "carte_identite",
+          "name": "Copie de la CIN",
+          "mandatory": true,
+          "condition": null,
+          "validity_days": null
+        },
+        {
+          "document_id": "justificatif_domicile",
+          "name": "Certificat de résidence",
+          "mandatory": true,
+          "condition": null,
+          "validity_days": 90
+        }
+      ]
+    },
+    {
+      "procedure_id": "DEMO_AUTORISATION",
+      "name": "Demande d'autorisation d'activité (exemple fictif)",
+      "description": "Dossier imaginaire combinant une pièce conditionnelle et une pièce facultative.",
+      "administration": "Commune fictive",
+      "source": "demo",
+      "source_url": null,
+      "source_detail": "Scénario inventé pour la démonstration",
+      "status": "draft",
+      "questions": [
+        {
+          "id": "local",
+          "label": "Êtes-vous locataire du local ?",
+          "options": ["oui", "non"]
+        }
+      ],
+      "documents": [
+        {
+          "document_id": "carte_identite",
+          "name": "Copie de la CIN",
+          "mandatory": true,
+          "condition": null,
+          "validity_days": null
+        },
+        {
+          "document_id": "contrat_bail",
+          "name": "Contrat de bail du local",
+          "mandatory": true,
+          "condition": {"field": "local", "operator": "eq", "value": "oui"},
+          "validity_days": null
+        },
+        {
+          "document_id": "plan_local",
+          "name": "Plan du local",
+          "mandatory": false,
+          "condition": null,
+          "validity_days": null,
+          "help": "Pièce facultative : son absence ne pénalise pas le dossier."
+        }
+      ]
+    }
+  ]
+}

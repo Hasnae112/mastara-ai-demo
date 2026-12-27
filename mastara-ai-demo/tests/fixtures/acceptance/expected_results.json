@@ -1,0 +1,143 @@
+{
+  "T01": {
+    "statuses": {
+      "carte_identite": "valid",
+      "formulaire": "valid",
+      "justificatif_domicile": "valid"
+    },
+    "score": 100,
+    "alert": null,
+    "recommendation": "Aucune pièce à ajouter."
+  },
+  "T02": {
+    "statuses": {
+      "carte_identite": "valid",
+      "formulaire": "valid",
+      "justificatif_domicile": "missing"
+    },
+    "score": 66.67,
+    "alert": null,
+    "recommendation": "Joindre le certificat de résidence."
+  },
+  "T03": {
+    "statuses": {
+      "carte_identite": "valid",
+      "formulaire": "valid",
+      "justificatif_domicile": "expired",
+      "engagement": "valid",
+      "autorisation": "missing"
+    },
+    "score": 60,
+    "alert": null,
+    "recommendation": "Actualiser le certificat et joindre l’autorisation."
+  },
+  "T04": {
+    "statuses": {
+      "carte_identite": "unverifiable",
+      "portrait": "optional_absent"
+    },
+    "score": 0,
+    "alert": null,
+    "recommendation": "Fournir une copie lisible de la carte."
+  },
+  "T05": {
+    "statuses": {
+      "carte_identite": "valid",
+      "formulaire": "inconsistent",
+      "justificatif_domicile": "valid"
+    },
+    "score": 66.67,
+    "alert": null,
+    "recommendation": "Vérifier le nom du formulaire par rapport à la carte."
+  },
+  "T06": {
+    "statuses": {
+      "carte_identite": "valid",
+      "portrait": "optional_absent"
+    },
+    "score": 100,
+    "alert": null,
+    "recommendation": "Le portrait reste facultatif."
+  },
+  "T07": {
+    "statuses": {
+      "carte_identite": "valid",
+      "carte_sejour": "not_applicable",
+      "justificatif_domicile": "not_applicable",
+      "contrat_vente": "not_applicable"
+    },
+    "score": 100,
+    "alert": null,
+    "recommendation": "Ne pas demander la carte de séjour."
+  },
+  "T08": {
+    "statuses": {
+      "carte_identite": "not_applicable",
+      "carte_sejour": "valid",
+      "justificatif_domicile": "not_applicable",
+      "contrat_vente": "not_applicable"
+    },
+    "score": 100,
+    "alert": null,
+    "recommendation": "Ne pas exiger la CNI pour ce profil."
+  },
+  "T09": {
+    "statuses": {
+      "carte_identite": "valid",
+      "carte_sejour": "not_applicable",
+      "justificatif_domicile": "missing",
+      "contrat_vente": "not_applicable"
+    },
+    "score": 50,
+    "alert": null,
+    "recommendation": "Joindre le certificat pour la différence d’adresse."
+  },
+  "T10": {
+    "statuses": {
+      "carte_identite": "valid",
+      "carte_sejour": "not_applicable",
+      "justificatif_domicile": "not_applicable",
+      "contrat_vente": "missing"
+    },
+    "score": 50,
+    "alert": null,
+    "recommendation": "Joindre la copie du contrat de vente pour cette cession."
+  },
+  "T11": {
+    "statuses": {
+      "carte_identite": "valid",
+      "portrait": "optional_absent"
+    },
+    "score": 100,
+    "alert": "duplicate",
+    "recommendation": "Ignorer la seconde copie."
+  },
+  "T12": {
+    "statuses": {
+      "carte_identite": "valid",
+      "carte_sejour": "not_applicable",
+      "justificatif_domicile": "unknown",
+      "contrat_vente": "not_applicable"
+    },
+    "score": null,
+    "alert": "condition_unknown",
+    "recommendation": "Clarifier la différence d’adresse avant de calculer."
+  },
+  "T13": {
+    "statuses": {
+      "mandat": "not_applicable"
+    },
+    "score": null,
+    "alert": "no_required_documents",
+    "recommendation": "Aucune pièce exigible. Ne pas diviser par zéro."
+  },
+  "T14": {
+    "statuses": {
+      "carte_identite": "inconsistent",
+      "portrait": "optional_absent"
+    },
+    "score": 0,
+    "alert": "wrong_content",
+    "recommendation": "Remplacer le bulletin par la carte demandée."
+  }
+}

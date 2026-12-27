@@ -1,0 +1,15 @@
+
+[
+  {
+    "id": "P1",
+    "name": "Procedure A",
+    "prerequisites": ["P2"],
+    "status": "validated"
+  },
+  {
+    "id": "P2",
+    "name": "Procedure B",
+    "prerequisites": ["P1"],
+    "status": "validated"
+  }
+]

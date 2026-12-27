@@ -1,0 +1,22 @@
+# Environnements et caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Secrets et réglages personnels
+.env
+.streamlit/secrets.toml
+
+# Fichiers calculés ou générés
+data/ai_index/
+data/demo/dossiers/
+data/processed/
+*.log
+*.zip
+
+private/
+data/m1_drafts/
+*.lock
+
+data/controle_idarati/

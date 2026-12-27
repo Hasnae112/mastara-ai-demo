@@ -1,0 +1,12 @@
+{
+  "id": "T01",
+  "procedure_id": "PROC_002",
+  "answers": {},
+  "reference_date": "2026-12-19",
+  "applicant": "TEST ALPHA",
+  "files": [
+    "documents/T01/carte_identite.pdf",
+    "documents/T01/formulaire.pdf",
+    "documents/T01/justificatif_domicile.pdf"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "T09",
+  "procedure_id": "PROC_001",
+  "answers": {
+    "profil": "marocain_maroc_ou_etranger",
+    "adresse_differente": "oui",
+    "cession": "non"
+  },
+  "reference_date": "2026-12-19",
+  "applicant": "TEST ALPHA",
+  "files": [
+    "documents/T09/carte_identite.pdf"
+  ]
+}

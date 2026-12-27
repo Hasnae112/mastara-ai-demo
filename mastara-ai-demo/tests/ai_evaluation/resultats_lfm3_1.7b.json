@@ -1,0 +1,204 @@
+{
+ "modele": "lfm3:1.7b",
+ "chargement_s": 7.1,
+ "memoire_mo": {
+  "lfm3:1.7b": 1119
+ },
+ "comprehension": {
+  "justes": 6,
+  "total": 14,
+  "mediane_s": 6.4,
+  "detail": [
+   [
+    "fr",
+    "Je veux voyager et je n'ai aucun document pour passer la frontière",
+    "passeport",
+    null,
+    false
+   ],
+   [
+    "fr",
+    "Je veux raser un vieux bâtiment",
+    "demolir",
+    null,
+    false
+   ],
+   [
+    "darija",
+    "bghit nsafer w ma3ndich bach ndouz l7oudoud",
+    "passeport",
+    "carte_identite",
+    false
+   ],
+   [
+    "ar",
+    "أريد السفر إلى الخارج وليس لدي وثيقة سفر",
+    "passeport",
+    null,
+    false
+   ],
+   [
+    "fr",
+    "Ma fille de 8 ans doit avoir son propre passeport",
+    "passeport",
+    "passeport",
+    true
+   ],
+   [
+    "fr",
+    "On a accueilli un bébé, comment l'enregistrer ?",
+    "acte_naissance",
+    "acte_naissance",
+    true
+   ],
+   [
+    "fr",
+    "Les travaux de ma maison sont finis, puis-je y vivre ?",
+    "habiter",
+    "habiter",
+    true
+   ],
+   [
+    "darija",
+    "bghit n9ad passeport jdid",
+    "passeport",
+    "carte_identite",
+    false
+   ],
+   [
+    "darija",
+    "jeddi toffa lbareh",
+    "deces",
+    "acte_naissance",
+    false
+   ],
+   [
+    "ar",
+    "أحتاج إلى جواز سفر لابنتي",
+    "passeport",
+    "carte_identite",
+    false
+   ],
+   [
+    "ar",
+    "أريد هدم بيت والدي",
+    "demolir",
+    "acte_naissance",
+    false
+   ],
+   [
+    "fr",
+    "Comment ouvrir un compte bancaire ?",
+    null,
+    null,
+    true
+   ],
+   [
+    "fr",
+    "Mon assurance auto a expiré",
+    null,
+    null,
+    true
+   ],
+   [
+    "darija",
+    "بغيت نحجز طيارة",
+    null,
+    null,
+    true
+   ]
+  ]
+ },
+ "redaction": {
+  "acceptees": 8,
+  "total": 8,
+  "detail": [
+   {
+    "langue": "fr",
+    "question": "Je souhaite faire un passeport pour mon fils.",
+    "genre": "proposal",
+    "acceptee": true,
+    "rejet": null,
+    "premier_mot_s": 8.6,
+    "total_s": 12.4,
+    "texte": "Cette démarche vous correspond, car elle permet d'obtenir le passeport biométrique pour votre fils mineur de moins de 12 ans résident à l'étranger."
+   },
+   {
+    "langue": "fr",
+    "question": "Quels sont les documents nécessaires pour construire ?",
+    "genre": "proposal",
+    "acceptee": true,
+    "rejet": null,
+    "premier_mot_s": 6.4,
+    "total_s": 8.5,
+    "texte": "Cette démarche vous correspond, car le permis de construire est un contrôle communal ou provincial qui valide votre projet de construction. Vous"
+   },
+   {
+    "langue": "fr",
+    "question": "J'habite en France et je souhaite renouveler ma CIN.",
+    "genre": "proposal",
+    "acceptee": true,
+    "rejet": null,
+    "premier_mot_s": 9.0,
+    "total_s": 12.2,
+    "texte": "Cette démarche vous correspond, car elle permet de renouveler votre carte nationale d'identité pour un Marocain résidant à l'étranger comme vous habitez en France."
+   },
+   {
+    "langue": "darija",
+    "question": "Bghit ndir passeport l weldi, 3mro 14 3am, f franca",
+    "genre": "proposal",
+    "acceptee": true,
+    "rejet": null,
+    "premier_mot_s": 7.8,
+    "total_s": 10.5,
+    "texte": "Cette démarche vous correspond, car elle permet d'obtenir un passeport biométrique pour les mineurs marocains vivant à l'étranger."
+   },
+   {
+    "langue": "darija",
+    "question": "dda3 liya livret de famille",
+    "genre": "proposal",
+    "acceptee": true,
+    "rejet": null,
+    "premier_mot_s": 6.3,
+    "total_s": 8.4,
+    "texte": "Cette démarche vous correspond, car elle permet d'obtenir un duplicata du livret de famille en cas de perte."
+   },
+   {
+    "langue": "ar",
+    "question": "أريد الحصول على رخصة البناء",
+    "genre": "proposal",
+    "acceptee": true,
+    "rejet": null,
+    "premier_mot_s": 6.1,
+    "total_s": 7.8,
+    "texte": "هذه المسطرة تناسبك لأنها تطلب رخصة بناء من قبل الجهة المختصة في المغرب."
+   },
+   {
+    "langue": "ar",
+    "question": "أحتاج إلى جواز سفر لابنتي، عمرها 8 سنوات، في فرنسا",
+    "genre": "proposal",
+    "acceptee": true,
+    "rejet": null,
+    "premier_mot_s": 10.4,
+    "total_s": 14.5,
+    "texte": "هذه المسطرة تناسبك لأنها تطلب جوازًا بيوميتري لمجتمعات مثلك التي تعيش خارج المغرب وتكون أقل من 12 عامًا."
+   },
+   {
+    "langue": "ar",
+    "question": "ضاع مني الدفتر العائلي",
+    "genre": "proposal",
+    "acceptee": true,
+    "rejet": null,
+    "premier_mot_s": 7.7,
+    "total_s": 11.1,
+    "texte": "هذه المسطرة تناسبك لأنها تطلب الحصول على duplicata من livret de famille عند فقدانه، وهذا ما تحتاجه."
+   }
+  ]
+ },
+ "extraction": {
+  "justes": 10,
+  "fausses": 0,
+  "attendues": 10,
+  "moyenne_s": 17.5
+ }
+}

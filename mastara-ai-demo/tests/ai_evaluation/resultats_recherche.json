@@ -1,0 +1,388 @@
+{
+ "règles seules, réglage": {
+  "justes": 27,
+  "total": 37,
+  "hors_catalogue_acceptes": 0,
+  "mediane_ms": 3,
+  "erreurs": [
+   [
+    "fr",
+    "Je veux voyager et je n'ai aucun document pour passer la frontière",
+    "passeport",
+    null
+   ],
+   [
+    "fr",
+    "Ma maison est terminée, je veux pouvoir y emménager légalement",
+    "habiter",
+    null
+   ],
+   [
+    "fr",
+    "Je viens de me marier, quel carnet dois-je demander ?",
+    "livret_famille",
+    null
+   ],
+   [
+    "fr",
+    "Je veux raser un vieux bâtiment",
+    "demolir",
+    null
+   ],
+   [
+    "fr",
+    "Je veux ajouter un étage à ma villa",
+    "construire",
+    null
+   ],
+   [
+    "fr",
+    "Mon grand-père vient de s'éteindre",
+    "deces",
+    null
+   ],
+   [
+    "darija",
+    "bghit nsafer w ma3ndich bach ndouz l7oudoud",
+    "passeport",
+    null
+   ],
+   [
+    "darija",
+    "bghit nzid tab9a f dar",
+    "construire",
+    null
+   ],
+   [
+    "ar",
+    "أريد السفر إلى الخارج وليس لدي وثيقة سفر",
+    "passeport",
+    null
+   ],
+   [
+    "ar",
+    "توفي جدي وأريد التصريح بذلك",
+    "deces",
+    null
+   ]
+  ]
+ },
+ "règles seules, réservé 1": {
+  "justes": 20,
+  "total": 30,
+  "hors_catalogue_acceptes": 0,
+  "mediane_ms": 3,
+  "erreurs": [
+   [
+    "fr",
+    "Je pars vivre au Canada, il me faut de quoi franchir les frontières",
+    "passeport",
+    null
+   ],
+   [
+    "fr",
+    "On a accueilli un bébé, comment l'enregistrer ?",
+    "acte_naissance",
+    null
+   ],
+   [
+    "fr",
+    "J'ai acheté un terrain et je veux y faire une villa",
+    "construire",
+    null
+   ],
+   [
+    "fr",
+    "Les travaux de ma maison sont finis, puis-je y vivre ?",
+    "habiter",
+    null
+   ],
+   [
+    "fr",
+    "Ma grand-mère nous a quittés hier",
+    "deces",
+    null
+   ],
+   [
+    "fr",
+    "Comment prouver mon adresse ?",
+    "certificat_residence",
+    null
+   ],
+   [
+    "darija",
+    "tzad 3andi weld bghit nsejlo",
+    "acte_naissance",
+    null
+   ],
+   [
+    "darija",
+    "bghit nhayed dar l9dima w nbni wa7da jdida",
+    "demolir",
+    "construire"
+   ],
+   [
+    "ar",
+    "رزقت بمولود وأريد تسجيله",
+    "acte_naissance",
+    null
+   ],
+   [
+    "ar",
+    "أريد السكن في منزلي الجديد بعد نهاية الأشغال",
+    "habiter",
+    null
+   ]
+  ]
+ },
+ "règles seules, réservé 2": {
+  "justes": 18,
+  "total": 25,
+  "hors_catalogue_acceptes": 0,
+  "mediane_ms": 3,
+  "erreurs": [
+   [
+    "fr",
+    "Il me faut un papier qui dit où je suis né",
+    "acte_naissance",
+    null
+   ],
+   [
+    "fr",
+    "Je dois faire tomber un mur porteur et toute la bâtisse",
+    "demolir",
+    null
+   ],
+   [
+    "fr",
+    "Je viens de m'installer en Belgique et je veux m'inscrire au consulat",
+    "immatriculation_consulaire",
+    null
+   ],
+   [
+    "darija",
+    "bghit lwer9a d zyada dyal benti",
+    "acte_naissance",
+    null
+   ],
+   [
+    "darija",
+    "بغيت نصاوب الباسبور لولدي",
+    "passeport",
+    null
+   ],
+   [
+    "ar",
+    "أريد نسخة كاملة من عقد ازدياد ابني",
+    "acte_naissance",
+    null
+   ],
+   [
+    "ar",
+    "توفيت والدتي في فرنسا",
+    "deces",
+    null
+   ]
+  ]
+ },
+ "règles + EmbeddingGemma 2, réglage": {
+  "justes": 34,
+  "total": 37,
+  "hors_catalogue_acceptes": 0,
+  "mediane_ms": 408,
+  "erreurs": [
+   [
+    "fr",
+    "Je veux voyager et je n'ai aucun document pour passer la frontière",
+    "passeport",
+    null
+   ],
+   [
+    "darija",
+    "bghit nsafer w ma3ndich bach ndouz l7oudoud",
+    "passeport",
+    null
+   ],
+   [
+    "darija",
+    "bghit nzid tab9a f dar",
+    "construire",
+    "demolir"
+   ]
+  ]
+ },
+ "règles + EmbeddingGemma 2, réservé 1": {
+  "justes": 27,
+  "total": 30,
+  "hors_catalogue_acceptes": 1,
+  "mediane_ms": 462,
+  "erreurs": [
+   [
+    "fr",
+    "J'ai acheté un terrain et je veux y faire une villa",
+    "construire",
+    null
+   ],
+   [
+    "darija",
+    "bghit nhayed dar l9dima w nbni wa7da jdida",
+    "demolir",
+    "construire"
+   ],
+   [
+    "fr",
+    "Mon assurance auto a expiré",
+    null,
+    "carte_identite"
+   ]
+  ]
+ },
+ "règles + EmbeddingGemma 2, réservé 2": {
+  "justes": 21,
+  "total": 25,
+  "hors_catalogue_acceptes": 2,
+  "mediane_ms": 369,
+  "erreurs": [
+   [
+    "fr",
+    "Il me faut un papier qui dit où je suis né",
+    "acte_naissance",
+    "carte_identite"
+   ],
+   [
+    "darija",
+    "bghit lwer9a d zyada dyal benti",
+    "acte_naissance",
+    null
+   ],
+   [
+    "fr",
+    "Comment obtenir un visa pour les États-Unis ?",
+    null,
+    "passeport"
+   ],
+   [
+    "darija",
+    "bghit nsift colis",
+    null,
+    "immatriculation_consulaire"
+   ]
+  ]
+ },
+ "classification": {
+  "regles": 5,
+  "avec_ia": 17,
+  "fausses": 0,
+  "total": 18,
+  "detail": [
+   [
+    "Nous, caïd de l'arrondissement fictif, attestons q",
+    "justificatif_domicile",
+    null,
+    "justificatif_domicile"
+   ],
+   [
+    "Entre Monsieur Karim Berrada, propriétaire, et Mad",
+    "contrat_bail",
+    null,
+    "contrat_bail"
+   ],
+   [
+    "Monsieur Karim Berrada cède définitivement à Madam",
+    "contrat_vente",
+    null,
+    "contrat_vente"
+   ],
+   [
+    "Registre de l'état civil, année 1992. L'enfant Nad",
+    "acte_naissance",
+    null,
+    "acte_naissance"
+   ],
+   [
+    "Royaume fictif. Type P. Nom Zahraoui. Prénoms Nadi",
+    "passeport",
+    null,
+    "passeport"
+   ],
+   [
+    "نحن قائد المقاطعة نشهد أن السيدة نادية الزهراوي تس",
+    "justificatif_domicile",
+    null,
+    null
+   ],
+   [
+    "Le directeur de la société fictive certifie que Ma",
+    "Attestation administrative",
+    null,
+    "Attestation administrative"
+   ],
+   [
+    "Consommation d'électricité du mois de novembre : 1",
+    "Facture",
+    null,
+    "Facture"
+   ],
+   [
+    "Faites revenir les oignons, ajoutez l'agneau, les ",
+    null,
+    null,
+    null
+   ],
+   [
+    "Cher ami, les vacances se passent bien, il fait be",
+    null,
+    null,
+    null
+   ],
+   [
+    "Développeuse web, cinq ans d'expérience, maîtrise ",
+    null,
+    null,
+    null
+   ],
+   [
+    "L'autorité locale fictive déclare que Monsieur Kar",
+    "justificatif_domicile",
+    null,
+    "justificatif_domicile"
+   ],
+   [
+    "Le bailleur met à disposition du preneur un local ",
+    "contrat_bail",
+    null,
+    "contrat_bail"
+   ],
+   [
+    "تم تسجيل المولود كريم في سجلات الحالة المدنية من أ",
+    "acte_naissance",
+    null,
+    "acte_naissance"
+   ],
+   [
+    "Le proviseur du lycée fictif certifie que l'élève ",
+    "Attestation administrative",
+    null,
+    "Attestation administrative"
+   ],
+   [
+    "Eau potable, relevé du compteur, total à payer 96 ",
+    "Facture",
+    null,
+    "Facture"
+   ],
+   [
+    "Chapitre premier. Le soleil se levait sur la monta",
+    null,
+    null,
+    null
+   ],
+   [
+    "Soldes exceptionnels dans tout le magasin, moins t",
+    null,
+    null,
+    null
+   ]
+  ]
+ }
+}

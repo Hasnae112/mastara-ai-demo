@@ -1,0 +1,10 @@
+{
+  "id": "T06",
+  "procedure_id": "PROC_004",
+  "answers": {},
+  "reference_date": "2026-12-19",
+  "applicant": "TEST ALPHA",
+  "files": [
+    "documents/T06/carte_identite.pdf"
+  ]
+}
